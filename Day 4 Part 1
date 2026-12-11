@@ -1,0 +1,56 @@
+Barcodes = []
+with open("Barcodes.txt") as text:
+    for line in text:
+        Barcode = []
+        Barcode.append(line.strip("\n"))
+
+        Barcodes.append(Barcode)
+Cost = 0
+one = []
+two = []
+three = []
+four = []
+five = []
+six = []
+seven = []
+eight = []
+nine = []
+ten = []
+for x in range(len(Barcodes)):
+
+    Barcode = Barcodes[x]
+    Listed = []
+    for char in Barcode[0]:
+        Listed.append(char)
+    Barcode = Listed
+    if len(Barcode) == 1:
+        one.append(Barcode)
+    if len(Barcode) == 2:
+        two.append(Barcode)
+    if len(Barcode) == 3:
+        three.append(Barcode)
+    if len(Barcode) == 4:
+        four.append(Barcode)
+    if len(Barcode) == 5:
+        five.append(Barcode)
+    if len(Barcode) == 6:
+        six.append(Barcode)
+    if len(Barcode) == 7:
+        seven.append(Barcode)
+    if len(Barcode) == 8:
+        eight.append(Barcode)
+    if len(Barcode) == 9:
+        nine.append(Barcode)
+    if len(Barcode) == 10:
+        ten.append(Barcode)
+print(one)
+# no single length barcodes
+for x in range(len(two)):
+    if two[x][0] != "?" and two[x][1] != "?" and two[x][1] != two[x][0]:
+        Cost += 2
+    
+    else:
+        Cost += 1
+print(Cost)
+
+# From here this process could be repeated until all barcode lengths are dealt with.
