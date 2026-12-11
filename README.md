@@ -9,14 +9,17 @@ I'm using Advent of Code to develop my programming, algorithmic thinking and pro
 I aim to solve the challenges using my own knowledge and understanding wherever possible. I have occasionally used AI assistance for debugging, receiving hints and understanding unfamiliar concepts. I make an effort to understand the solutions and approaches rather than simply copying code.
 
 ## Progress
-
+✅ = Completed
+🟡 = Attempted
+❌ = Unattempted
+🔄 = In progress
 | Day | Part 1 | Part 2 |
 |:---:|:---:|:---:|
 | 1 | ✅ | ✅ |
-| 2 | ✅ | ❌ |
-| 3 | ❌ | ❌ |
-| 4 | ✅(proof of concept) |❌|
-| 5 | 🔄 (in progress)| — |
+| 2 | ✅ | 🟡|
+| 3 | 🟡 | ❌ |
+| 4 | 🟡 |❌|
+| 5 | 🔄| — |
 | 6 | — | — |
 | 7 | — | — |
 | 8 | — | — |
