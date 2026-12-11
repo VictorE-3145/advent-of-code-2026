@@ -1,0 +1,17 @@
+import statistics
+Numbers = []
+with open("Numbers.txt") as n:
+    for x in n:
+        Numbers.append(x.strip())
+print(Numbers)
+mostpop1 = statistics.mode(Numbers)
+print(mostpop1)
+Numbers.remove(mostpop1)
+mostpop2 = statistics.mode(Numbers)
+print(mostpop2)
+Numbers.remove(mostpop2)
+mostpop3 = statistics.mode(Numbers)
+print(mostpop3)
+
+answer = int(mostpop1) * int(mostpop2) * int(mostpop3)
+print(answer
