@@ -1,48 +1,51 @@
-Advent of Code 2026
+# Advent of Code 2026
 
 My solutions to the 2026 Advent of Code challenges, written in Python.
 
-About
+## About
 
-I'm using Advent of Code to develop my programming, algorithmic thinking and problem-solving skills alongside my A-level Computer Science studies. I aim to solve the challenges using my own knowledge and understanding wherever possible. I have occasionally used AI assistance for debugging, receiving hints and understanding unfamiliar concepts. I make an effort to understand the solutions and approaches rather than simply copying code.
+I'm using Advent of Code to develop my programming, algorithmic thinking and problem-solving skills alongside my A-level Computer Science studies.
 
-Progress:
-Day 1: ✅ ✅
-Day 2:✅ ❌
-Day 3:✅ ❌
-Day 4:🔄
-Day 5:
-Day 6:
-Day 7:
-Day 8:
-Day 9:
-Day 10:
-Day 11:
-Day 12:
-Day 13:
-Day 14:
-Day 15:
-Day 16:
-Day 17:
-Day 18:
-Day 19:
-Day 20:
-Day 21:
-Day 22:
-Day 23:
-Day 24:
-Day 25:
+I aim to solve the challenges using my own knowledge and understanding wherever possible. I have occasionally used AI assistance for debugging, receiving hints and understanding unfamiliar concepts. I make an effort to understand the solutions and approaches rather than simply copying code.
 
-Languages & Tools
+## Progress
 
-Python 3
+| Day | Part 1 | Part 2 |
+|:---:|:---:|:---:|
+| 1 | ✅ | ✅ |
+| 2 | ✅ | ❌ |
+| 3 | ❌ | ❌ |
+| 4 | 🔄 In progress | — |
+| 5 | — | — |
+| 6 | — | — |
+| 7 | — | — |
+| 8 | — | — |
+| 9 | — | — |
+| 10 | — | — |
+| 11 | — | — |
+| 12 | — | — |
+| 13 | — | — |
+| 14 | — | — |
+| 15 | — | — |
+| 16 | — | — |
+| 17 | — | — |
+| 18 | — | — |
+| 19 | — | — |
+| 20 | — | — |
+| 21 | — | — |
+| 22 | — | — |
+| 23 | — | — |
+| 24 | — | — |
+| 25 | — | — |
 
-Goals
+## Languages & Tools
 
-Improve algorithmic problem-solving.
+- Python 3
+- GitHub
 
-Explore different approaches to programming challenges.
+## Goals
 
-Develop an understanding of algorithm efficiency.
-
-Learn new programming techniques independently.
+- Improve algorithmic problem-solving.
+- Explore different approaches to programming challenges.
+- Develop an understanding of algorithm efficiency.
+- Learn new programming techniques independently.
