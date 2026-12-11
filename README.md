@@ -15,7 +15,7 @@ I aim to solve the challenges using my own knowledge and understanding wherever 
 | 1 | ✅ | ✅ |
 | 2 | ✅ | ❌ |
 | 3 | ❌ | ❌ |
-| 4 | ✅(not efficiently) | — |
+| 4 | ✅(proof of concept) | — |
 | 5 | — | — |
 | 6 | — | — |
 | 7 | — | — |
