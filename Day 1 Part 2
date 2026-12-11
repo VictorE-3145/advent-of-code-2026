@@ -1,0 +1,25 @@
+from collections import Counter
+Numbers = []
+with open("Numbers.txt") as n:
+for x in n:
+Numbers.append(x.strip())
+least = []
+intNumbers = []
+for x in range(len(Numbers)):
+intNumbers.append(int(Numbers[x]))
+Counted = Counter(intNumbers)
+frequencies = []
+for x in range(999):
+if Counted[x] != 0:
+
+    if Counted[x] == 1:
+        least.append(x)
+    if Counted[x] == 2:
+        least.append(x)
+    frequencies.append(Counted[x])
+
+frequencies.sort()
+print(frequencies[0])
+print(frequencies[1])
+print(frequencies[2])
+print(least[0] * least[1] * least[2])
