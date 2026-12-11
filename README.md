@@ -4,7 +4,7 @@ My solutions to the 2026 Advent of Code challenges, written in Python.
 
 About
 
-I'm using Advent of Code to develop my programming, algorithmic thinking and problem-solving skills alongside my A-level Computer Science studies.
+I'm using Advent of Code to develop my programming, algorithmic thinking and problem-solving skills alongside my A-level Computer Science studies. I aim to solve the challenges using my own knowledge and understanding wherever possible. I have occasionally used AI assistance for debugging, receiving hints and understanding unfamiliar concepts. I make an effort to understand the solutions and approaches rather than simply copying code.
 
 Progress:
 Day 1: ✅ ✅
