@@ -1,0 +1,26 @@
+TreeMap = []
+with open("TreeMap.txt") as unformattedtreeMap:
+    for line in unformattedtreeMap:
+        line = line.strip()
+        row = []
+        for character in line:
+
+            if character == ".":
+                row.append("0")
+            else:
+                row.append("1")
+        TreeMap.append(row)
+squares = 0
+for i in range(len(TreeMap)):
+    Line = TreeMap[i]
+    try:
+        NextLine = TreeMap[i+1]
+    except:
+        break
+    for x in range(len(Line)):
+        try:
+            if Line[x] == "1" and NextLine[x+1] == "1" and Line[x+1]== "1" and NextLine[x]== "1" :
+                squares += 1
+        except:
+            break
+print(squares)
